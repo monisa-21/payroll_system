@@ -1,0 +1,6 @@
+{
+  "name": "PayLedger — Payroll Management System",
+  "description": "Manage employees, run monthly payrolls, calculate taxes and deductions, generate printable payslips, and export a ready-to-run Java Spring Boot REST backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
